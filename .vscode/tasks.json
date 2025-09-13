@@ -1,0 +1,65 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install backend deps",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"cd d:/documents/Desktop/ai-smart-allocation/backend; npm install"
+			]
+		},
+		{
+			"label": "Build and start backend (dev)",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"cd d:/documents/Desktop/ai-smart-allocation/backend; npm run dev"
+			]
+		},
+		{
+			"label": "Install backend deps (retry)",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"cd d:/documents/Desktop/ai-smart-allocation/backend; npm install --legacy-peer-deps"
+			]
+		},
+		{
+			"label": "Install backend deps (final)",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"cd d:/documents/Desktop/ai-smart-allocation/backend; npm install --force"
+			]
+		},
+		{
+			"label": "Run backend dev server",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				"cd d:/documents/Desktop/ai-smart-allocation/backend; npm run dev"
+			]
+		}
+	]
+}

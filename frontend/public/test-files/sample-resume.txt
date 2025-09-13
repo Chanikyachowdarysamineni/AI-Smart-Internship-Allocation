@@ -1,0 +1,66 @@
+John Doe
+Software Engineer
+Email: john.doe@example.com
+Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Results-oriented professional with 5+ years of experience in full-stack development.
+Detail-oriented individual with proven track record in delivering high-quality software solutions.
+
+WORK EXPERIENCE
+
+Senior Software Developer | Tech Solutions Inc. | 2021 - Present
+• Led development of web applications using React, Node.js, and MongoDB
+• Managed a team of 3 junior developers
+• Implemented CI/CD pipelines improving deployment efficiency by 40%
+• Collaborated with cross-functional teams to deliver projects on time
+
+Software Developer | Digital Innovations LLC | 2019 - 2021  
+• Developed and maintained RESTful APIs using Python and Flask
+• Built responsive web interfaces with HTML, CSS, and JavaScript
+• Worked with databases including PostgreSQL and MySQL
+• Participated in code reviews and agile development processes
+
+Junior Developer | StartupTech | 2018 - 2019
+• Contributed to mobile app development using React Native
+• Assisted in debugging and testing applications
+• Learned modern development practices and tools
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+University of Technology | 2014 - 2018
+GPA: 3.7/4.0
+Relevant Coursework: Data Structures, Algorithms, Software Engineering, Database Systems
+
+TECHNICAL SKILLS
+
+Programming Languages: JavaScript, Python, Java, TypeScript
+Frontend Technologies: React, Vue.js, HTML5, CSS3, Sass
+Backend Technologies: Node.js, Express, Flask, Django
+Databases: MongoDB, PostgreSQL, MySQL, Redis
+Tools & Technologies: Git, Docker, AWS, Jenkins, Jira
+
+CERTIFICATIONS
+
+• AWS Certified Developer Associate (2022)
+• Google Analytics Certified (2021)
+
+PROJECTS
+
+E-commerce Platform (2022)
+• Built full-stack e-commerce solution with React and Node.js
+• Integrated payment processing with Stripe API
+• Implemented user authentication and authorization
+
+Task Management App (2021)
+• Developed task management application with real-time updates
+• Used Socket.io for real-time communication
+• Deployed on AWS with automated CI/CD pipeline
+
+ACHIEVEMENTS
+
+• Employee of the Month - Tech Solutions Inc. (June 2022)
+• Led successful migration project reducing system downtime by 60%
+• Mentored 5 junior developers in modern web development practices

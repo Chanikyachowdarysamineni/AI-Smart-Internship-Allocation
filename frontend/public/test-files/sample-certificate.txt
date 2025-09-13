@@ -1,0 +1,40 @@
+CERTIFICATE OF COMPLETION
+
+This is to certify that
+
+JANE SMITH
+
+has successfully completed the comprehensive training program
+
+ADVANCED WEB DEVELOPMENT CERTIFICATION
+
+This program covered the following areas:
+• Modern JavaScript (ES6+)
+• React.js Framework
+• Node.js Backend Development  
+• Database Management
+• API Development and Integration
+• Cloud Deployment Strategies
+
+Issued by: TechEdu Professional Institute
+Date of Issue: September 15, 2023
+Certificate ID: TECH-2023-WD4567
+Expiry Date: September 15, 2025
+
+Program Duration: 120 Hours
+Final Score: 94/100
+
+This certificate validates that the recipient has demonstrated proficiency in:
+- Building responsive web applications
+- Implementing modern development practices
+- Working with cloud technologies
+- Understanding software architecture principles
+
+Authorized by:
+Dr. Sarah Johnson
+Director of Certification Programs
+TechEdu Professional Institute
+
+Certificate Verification URL: https://verify.techedu.com/TECH-2023-WD4567
+
+This digital certificate is valid and can be verified online using the certificate ID above.
